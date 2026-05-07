@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style_padrao.css">
+    <script src="../js/cad.js" defer></script>
+    <title>Sistema para Controle de Entregas</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="./cad_entrega.html">Cadastrar Entrega</a>
+            <a href="./lst_entrega.html">Listar Entrega</a>
+            <a href="./cst_entrega.html">Consultar Entrega</a>
+            <a href="./dlt_entrega.html">Deletar Entrega</a>
+
+        </nav>
+    </header>
+
+    <hr>
+    <br>
+    <main>
+        <section>
+            <h1>
+                Sistema de Cadastro de Entregas
+            </h1>
+            <br>
+            <p>Insira os dados abaixo para cadastrar:</p><br><br>
+            <form>
+                <label for="carga">Insira o TIPO da Carga:</label>
+                <input type="text" id="carga" placeholder="Carga">
+                <br>
+                <label for="descricao_carga">Insira a DESCRIÇÃO da Carga:</label>
+                <input type="text" id="descricao_carga" placeholder="Descrição">
+                <br>
+                <label for="peso">Insira o PESO da Carga:</label>
+                <input type="number" id="peso" placeholder="Peso">
+                <br>
+                <label for="distancia">Insira a DISTÂNCIA da Carga:</label>
+                <input type="number" id="distancia" placeholder="Distância">
+                <br>
+                <label for="prioridade">Insira a PRIORIDADE da Carga:</label>
+                <input type="text" id="prioridade" placeholder="Prioridade">
+                <br>
+                <br>
+                <button id="btn_cadastrar">Cadastrar Entrega</button>
+
+            </form>
+        </section>
+        <div id="resposta"></div>
+    </main>
+</body>
+
+</html>

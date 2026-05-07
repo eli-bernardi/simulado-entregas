@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    align-items: center;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000;
+}
+
+body {
+    text-align: center;
+    align-items: center;
+    background-color: rgb(116, 211, 147);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 1.20rem;
+}
+
+input {
+    background-color: #000;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    width: auto;
+    height: 24px;
+    font-size: 1.20rem;
+}
+
+hr {
+    align-items: center ;
+    height: 2px;
+    background-color: #000;
+    border: none;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+button {
+    background-color: #000;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    width: 140px;
+    height: 48px;
+    font-size: 1.20rem;
+}
